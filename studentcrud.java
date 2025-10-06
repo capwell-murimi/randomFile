@@ -130,6 +130,7 @@ public class studentcrud{
                 if(students.get(i).getId() == id){
                     students.remove(i);
                     System.out.println("Deleted successfully!..");
+                    
                 }
             }
             System.out.println(id + "Does not exist!");
@@ -141,7 +142,7 @@ public class studentcrud{
                 writer.println("ID,Name,Age");
 
                 for(Student s: students){
-                    
+
                     writer.println(s.getId() + "," + s.getName() + "," + s.getAge());
                 }
                 System.out.println("Saved to csv");
